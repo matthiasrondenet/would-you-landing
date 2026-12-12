@@ -21,10 +21,10 @@ export const terms: Localized<DocCopy> = {
         id: 'use',
         title: 'Using Would You',
         items: [
-          'What it does :: Would You lets you answer “would you rather” questions, see how others answered, compare with friends, join groups and earn XP and badges.',
-          'Your nickname :: Choose a nickname and avatar that are not offensive, hateful or impersonating someone else. We may change or remove ones that are.',
-          'Fair use :: Do not cheat, use bots, overload the service or try to get around its limits.',
-          'Respect :: Do not harass other players through friend requests or groups.',
+          [{ strong: "What it does" }, " — Would You lets you answer “would you rather” questions, see how others answered, compare with friends, join groups and earn XP and badges."],
+          [{ strong: "Your nickname" }, " — Choose a nickname and avatar that are not offensive, hateful or impersonating someone else. We may change or remove ones that are."],
+          [{ strong: "Fair use" }, " — Do not cheat, use bots, overload the service or try to get around its limits."],
+          [{ strong: "Respect" }, " — Do not harass other players through friend requests or groups."],
         ],
       },
       {
@@ -84,10 +84,10 @@ export const terms: Localized<DocCopy> = {
         id: 'use',
         title: 'Utiliser Would You',
         items: [
-          'Ce que fait l’app :: Would You permet de répondre à des questions « tu préfères ? », de voir les réponses des autres, de comparer avec ses amis, de rejoindre des groupes et de gagner de l’XP et des badges.',
-          'Votre pseudo :: Choisissez un pseudo et un avatar qui ne soient ni offensants, ni haineux, ni usurpateurs. Nous pouvons modifier ou retirer ceux qui le sont.',
-          'Usage loyal :: Ne trichez pas, n’utilisez pas de robots, ne surchargez pas le service et ne cherchez pas à contourner ses limites.',
-          'Respect :: Ne harcelez pas d’autres joueurs via les demandes d’amis ou les groupes.',
+          [{ strong: "Ce que fait l’app" }, " — Would You permet de répondre à des questions « tu préfères ? », de voir les réponses des autres, de comparer avec ses amis, de rejoindre des groupes et de gagner de l’XP et des badges."],
+          [{ strong: "Votre pseudo" }, " — Choisissez un pseudo et un avatar qui ne soient ni offensants, ni haineux, ni usurpateurs. Nous pouvons modifier ou retirer ceux qui le sont."],
+          [{ strong: "Usage loyal" }, " — Ne trichez pas, n’utilisez pas de robots, ne surchargez pas le service et ne cherchez pas à contourner ses limites."],
+          [{ strong: "Respect" }, " — Ne harcelez pas d’autres joueurs via les demandes d’amis ou les groupes."],
         ],
       },
       {

@@ -75,18 +75,18 @@ export const privacy: Localized<DocCopy> = {
         id: 'device',
         title: 'What stays on your phone',
         items: [
-          'Sign-in token :: kept in the secure storage of your phone so you stay signed in.',
-          'Camera :: only used when you scan a group QR code. Images are processed on the phone and never sent to us.',
-          'Theme choice :: your light or dark preference stays on the phone.',
+          [{ strong: "Sign-in token" }, " — kept in the secure storage of your phone so you stay signed in."],
+          [{ strong: "Camera" }, " — only used when you scan a group QR code. Images are processed on the phone and never sent to us."],
+          [{ strong: "Theme choice" }, " — your light or dark preference stays on the phone."],
         ],
       },
       {
         id: 'use',
         title: 'How we use it',
         items: [
-          'To run the game :: show questions, count votes, give XP and badges.',
-          'To power the social features :: friends, comparisons and groups.',
-          'To protect the service :: limit abuse and fix technical problems.',
+          [{ strong: "To run the game" }, " — show questions, count votes, give XP and badges."],
+          [{ strong: "To power the social features" }, " — friends, comparisons and groups."],
+          [{ strong: "To protect the service" }, " — limit abuse and fix technical problems."],
         ],
         after: [
           'Public results are totals only, like “58% picked Pizza”. Nobody outside your friends and your groups can see what you picked.',
@@ -212,18 +212,18 @@ export const privacy: Localized<DocCopy> = {
         id: 'device',
         title: 'Ce qui reste sur votre téléphone',
         items: [
-          'Jeton de connexion :: gardé dans le stockage sécurisé du téléphone pour rester connecté.',
-          'Caméra :: utilisée uniquement pour scanner le QR code d’un groupe. Les images sont traitées sur le téléphone et jamais envoyées.',
-          'Thème :: votre préférence clair ou sombre reste sur le téléphone.',
+          [{ strong: "Jeton de connexion" }, " — gardé dans le stockage sécurisé du téléphone pour rester connecté."],
+          [{ strong: "Caméra" }, " — utilisée uniquement pour scanner le QR code d’un groupe. Les images sont traitées sur le téléphone et jamais envoyées."],
+          [{ strong: "Thème" }, " — votre préférence clair ou sombre reste sur le téléphone."],
         ],
       },
       {
         id: 'use',
         title: 'Comment nous les utilisons',
         items: [
-          'Faire fonctionner le jeu :: afficher les questions, compter les votes, donner l’XP et les badges.',
-          'Alimenter les fonctions sociales :: amis, comparaisons et groupes.',
-          'Protéger le service :: limiter les abus et corriger les problèmes techniques.',
+          [{ strong: "Faire fonctionner le jeu" }, " — afficher les questions, compter les votes, donner l’XP et les badges."],
+          [{ strong: "Alimenter les fonctions sociales" }, " — amis, comparaisons et groupes."],
+          [{ strong: "Protéger le service" }, " — limiter les abus et corriger les problèmes techniques."],
         ],
         after: [
           'Les résultats publics sont de simples totaux, comme « 58 % ont choisi Pizza ». Personne en dehors de vos amis et de vos groupes ne voit ce que vous avez choisi.',
