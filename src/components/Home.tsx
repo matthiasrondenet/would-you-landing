@@ -200,14 +200,14 @@ export const Home: React.FC = () => {
               <p>{t.friendsText}</p>
               <div className="friend-list" aria-hidden="true">
                 {[
-                  ['Maya', 14],
-                  ['Jonas', 200],
-                  ['Priya', 320],
-                ].map(([name, hue]) => (
+                  ['Maya', 14, 240],
+                  ['Jonas', 200, 180],
+                  ['Priya', 320, 90],
+                ].map(([name, hue, xp]) => (
                   <div className="friend" key={name}>
                     <Avatar hue={Number(hue)} letter={String(name).charAt(0)} />
                     {name}
-                    <span className="friend-mark">✓ ✓ ✗</span>
+                    <span className="friend-mark">{xp} XP</span>
                   </div>
                 ))}
               </div>

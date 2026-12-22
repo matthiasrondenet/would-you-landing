@@ -5,7 +5,7 @@ export const BASE = import.meta.env.BASE_URL;
 export const PLAY_URL = (import.meta.env.VITE_PLAY_URL as string | undefined) ?? '';
 
 export const SUPPORT_EMAIL = 'hello@yasd.io';
-export const LAST_UPDATED = { en: 'November 24, 2026', fr: '24 novembre 2026' } as const;
+export const LAST_UPDATED = { en: 'November 30, 2026', fr: '30 novembre 2026' } as const;
 
 export const PATHS = {
   home: BASE,

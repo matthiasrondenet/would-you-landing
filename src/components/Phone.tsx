@@ -119,7 +119,7 @@ export const Phone: React.FC = () => {
         <div className="tabs" aria-hidden="true">
           {t.phoneTabs.map((label, i) => (
             <div key={label} className={i === 0 ? 'on' : undefined}>
-              <i>{['▶', '👥', '🎪', '🙂'][i]}</i>
+              <i>{['▶', '🎪', '👥', '🙂'][i]}</i>
               {label}
             </div>
           ))}
