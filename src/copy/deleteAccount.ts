@@ -62,8 +62,8 @@ export const deleteAccount: Localized<DeleteCopy> = {
     stepsKicker: 'Comment faire',
     stepsTitle: 'Dans l’application',
     steps: [
-      'Ouvrez Would You et allez dans l’onglet Profil (« Profile »).',
-      'Faites défiler jusqu’en bas et touchez « Delete account ».',
+      'Ouvrez Would You et allez dans l’onglet Profil.',
+      'Faites défiler jusqu’en bas et touchez « Supprimer le compte ».',
       'Confirmez. Le compte est supprimé immédiatement.',
     ],
     stepsNote:

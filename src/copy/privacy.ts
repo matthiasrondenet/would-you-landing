@@ -82,6 +82,7 @@ export const privacy: Localized<DocCopy> = {
         items: [
           [{ strong: "Your account" }, " — your account identifier, nickname, avatar, XP, recovery code and sign-in token, kept in the secure storage of your phone so you stay signed in."],
           [{ strong: "Camera" }, " — only used when you scan a group QR code. Images are processed on the phone and never sent to us."],
+          [{ strong: "Language" }, " — the language you play in, kept on the phone and sent with each request so questions come back translated."],
         ],
       },
       {
@@ -224,6 +225,7 @@ export const privacy: Localized<DocCopy> = {
         items: [
           [{ strong: "Votre compte" }, " — identifiant, pseudo, avatar, XP, code de récupération et jeton de connexion, gardés dans le stockage sécurisé du téléphone pour rester connecté."],
           [{ strong: "Caméra" }, " — utilisée uniquement pour scanner le QR code d’un groupe. Les images sont traitées sur le téléphone et jamais envoyées."],
+          [{ strong: "Langue" }, " — la langue du jeu, gardée sur le téléphone et envoyée avec chaque requête pour recevoir les questions traduites."],
         ],
       },
       {
@@ -258,7 +260,7 @@ export const privacy: Localized<DocCopy> = {
         title: 'Vos droits',
         paragraphs: [
           'Selon le RGPD, vous pouvez accéder à vos données, les corriger, les exporter ou les supprimer, et vous opposer à certains traitements. Écrivez à hello@yasd.io, nous répondons sous 30 jours. Vous pouvez aussi saisir votre autorité de protection des données (en France, la CNIL).',
-          'Pour supprimer votre compte, utilisez « Delete account » dans l’onglet Profil de l’application, ou consultez la page « Supprimer votre compte » de ce site.',
+          'Pour supprimer votre compte, utilisez « Supprimer le compte » dans l’onglet Profil de l’application, ou consultez la page « Supprimer votre compte » de ce site.',
         ],
       },
       {
