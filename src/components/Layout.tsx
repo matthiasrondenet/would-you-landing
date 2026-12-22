@@ -41,12 +41,16 @@ export const PlayBadge: React.FC = () => {
       </span>
     </>
   );
-  return PLAY_URL ? (
-    <a className="play" href={PLAY_URL} target="_blank" rel="noopener noreferrer">
-      {inner}
-    </a>
-  ) : (
-    <span className="play play-soon">{inner}</span>
+  return (
+    <div className="get">
+      {PLAY_URL ? (
+        <a className="play" href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+          {inner}
+        </a>
+      ) : (
+        <span className="play play-soon">{inner}</span>
+      )}
+    </div>
   );
 };
 
@@ -115,9 +119,11 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
             <a href={PATHS.privacy}>{c.navPrivacy}</a>
           </nav>
           <LangSwitch className="bar-lang" />
-          <a className="btn btn-ink" href={anchor('#download')}>
-            {c.getApp}
-          </a>
+          {PLAY_URL && (
+            <a className="btn bar-cta" href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+              {c.getApp}
+            </a>
+          )}
           <button
             type="button"
             className="menu-btn"
@@ -150,6 +156,11 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
             {c.navFeatures}
           </a>
           <a href={PATHS.privacy}>{c.navPrivacy}</a>
+          {PLAY_URL && (
+            <a href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+              {c.getApp}
+            </a>
+          )}
           <LangSwitch className="drawer-lang" />
         </div>
       </header>
@@ -165,9 +176,13 @@ export const Layout: React.FC<LayoutProps> = ({ children, home: isHome = false }
           <div>
             <h4>{t.footApp}</h4>
             <ul>
-              <li>
-                <a href={anchor('#download')}>{t.playBig}</a>
-              </li>
+              {PLAY_URL && (
+                <li>
+                  <a href={PLAY_URL} target="_blank" rel="noopener noreferrer">
+                    {t.playBig}
+                  </a>
+                </li>
+              )}
               <li>
                 <a href={anchor('#how')}>{c.navHow}</a>
               </li>
